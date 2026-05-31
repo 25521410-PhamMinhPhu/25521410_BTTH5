@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1780139247 source:d:\codeblocks\oop\lab5\xyz\khachhang.cpp
+	"KhachHang.h"
+
+1780139248 d:\codeblocks\oop\lab5\xyz\khachhang.h
+	<iostream>
+	<string>
+
+1780139247 source:d:\codeblocks\oop\lab5\xyz\khachhanga.cpp
+	"KhachHangA.h"
+
+1780139247 d:\codeblocks\oop\lab5\xyz\khachhanga.h
+	"KhachHang.h"
+
+1780139248 source:d:\codeblocks\oop\lab5\xyz\khachhangb.cpp
+	"KhachHangB.h"
+
+1780139247 d:\codeblocks\oop\lab5\xyz\khachhangb.h
+	"KhachHang.h"
+
+1780139248 source:d:\codeblocks\oop\lab5\xyz\khachhangc.cpp
+	"KhachHangC.h"
+
+1780139248 d:\codeblocks\oop\lab5\xyz\khachhangc.h
+	"KhachHang.h"
+
+1780140030 source:d:\codeblocks\oop\lab5\xyz\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+	<iomanip>
+	"KhachHangA.h"
+	"KhachHangB.h"
+	"KhachHangC.h"
+
